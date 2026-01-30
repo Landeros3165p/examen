@@ -5,16 +5,44 @@ public class examen {
     Scanner sc = new Scanner (System.in) ;
 
     int niño = 0, niña = 0, joven_Hombre=0, joven_mujer=0, adultojoven_mujer= 0, adultojoven_hombre=0,adulto_mujer= 0, adulto_hombre=0 , adultomayor_mujer = 0, adultomayor_hombre=0;
-    int acumulado = 0, total= 0;
-    char sexooo ;
+    int acumulado = 0, total= 0 , edad = 0;
+    char sexo ;
+    
     char continua = 's';
 
     while (continua != 'n'){
 
+        System.out.println("ingresa Sexo de la persona (H para Hombre, M para Mujer)");
+            char genero = sc.next().charAt(0);
+
+            System.out.println("ingresa tu edad");
+            edad = sc.nextInt();
+      
+      
+            switch (genero) {
+            case 'M' : 
+            case 'm' :
+                if (edad >= 16 && edad <= 21 ) {
+                    niño ++;                   
+                } else if (edad >= 1 && edad <= 15)   {
+                   joven_Hombre++;     
+
+            }else if (edad >= 16 && edad <= 21) {}
+                
+                else {  adultomayor_hombre ++;
+                }
+
+
+                
+                break;
+            default:
+                throw new AssertionError();
+        }
+
 
        
         
-
+    }
 
     
     }
@@ -28,10 +56,6 @@ public class examen {
 
 
 
- }
-
-
-
-}
+ 
      
 
