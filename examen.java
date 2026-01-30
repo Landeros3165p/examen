@@ -35,11 +35,25 @@ public class examen {
 
             }  else {  adultomayor_hombre ++;
                 }
+                break ;
+               
+                case 'F' : 
+            case 'f' :
+                if (edad >= 1 && edad <= 15 ) {
+                    niña ++;                   
+                } else if (edad >=16 && edad <= 21)   {
+                   joven_mujer++;     
 
-
+            }else if (edad >= 21 && edad <= 30) {
+                adultojoven_mujer ++ ;
+            }else if (edad >= 31 && edad <= 60){
+                adulto_mujer ++;
                 
-            break;
-            default:
+
+            }  else {  adultomayor_mujer ++;
+                }
+           break;
+            default:{System.out.println("Letra no valida");}
                 
         }
 
