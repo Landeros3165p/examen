@@ -17,6 +17,7 @@ public class examen {
 
             System.out.println("ingresa tu edad");
                 int edad = sc.nextInt();
+                total ++;
       
       
             switch (genero) {
@@ -32,8 +33,7 @@ public class examen {
             }else if (edad >= 31 && edad <= 60){
                 adulto_hombre ++;
                 
-
-            }  else {  adultomayor_hombre ++;
+            }  else if (edad > 60) {  adultomayor_hombre ++;
                 }
                 break ;
                
@@ -49,11 +49,11 @@ public class examen {
             }else if (edad >= 31 && edad <= 60){
                 adulto_mujer ++;
                 }  
-                else {  adultomayor_mujer ++;
+                else if (edad > 60){  adultomayor_mujer ++;
                 }
            break;
            
-           
+          
 
         }
 
@@ -61,16 +61,16 @@ public class examen {
             continua = sc.next().charAt(0) ;
                  }
 
-                 System.out.println("el total de niños es" + niño);
+                 System.out.println("el total de Niños es" + niño);
                  System.out.println("el total de minños es" + niña);
                  System.out.println("el total de jovenes hombres es" + joven_Hombre);
                  System.out.println("el total de jovenes hombres es" + joven_mujer);
                  System.out.println("el total de adultos jovenes hombres es" + adultojoven_hombre);
                  System.out.println("el total de adultos jovenes hombres es" + adultojoven_mujer);
                  System.out.println("el total de adultos hombres" + adulto_hombre );
-                   System.out.println("el total de adultos hombres" + adulto_mujer);
-                 System.out.println("el total de adultos mayores jovenes" + adultomayor_hombre);
-                 System.out.println("el total de adultos mayores jovenes" + adultomayor_mujer);
+                System.out.println("el total de adultos hombres" + adulto_mujer);
+                 System.out.println("el total de adultos mayores hombre" + adultomayor_hombre);
+                 System.out.println("el total de adultos mayores mujer" + adultomayor_mujer);
                  System.out.println("el total de personas encuestadas" + total);
     
     }
