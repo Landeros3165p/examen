@@ -22,21 +22,25 @@ public class examen {
             switch (genero) {
             case 'M' : 
             case 'm' :
-                if (edad >= 16 && edad <= 21 ) {
+                if (edad >= 1 && edad <= 15 ) {
                     niño ++;                   
-                } else if (edad >= 1 && edad <= 15)   {
+                } else if (edad >=16 && edad <= 21)   {
                    joven_Hombre++;     
 
-            }else if (edad >= 16 && edad <= 21) {}
+            }else if (edad >= 21 && edad <= 30) {
+                adultojoven_hombre ++ ;
+            }else if (edad >= 31 && edad <= 60){
+                adulto_hombre ++;
                 
-                else {  adultomayor_hombre ++;
+
+            }  else {  adultomayor_hombre ++;
                 }
 
 
                 
-                break;
+            break;
             default:
-                throw new AssertionError();
+                
         }
 
 
