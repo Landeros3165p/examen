@@ -32,9 +32,10 @@ public class HelloController {
            txtArea.setText("Error cero no es aceptado");
            return;
        }
+        double resultado;
 
+       double pi= 3.1416;
 
-        Circulo.SetVisible(true);
 
     }
     @FXML
@@ -43,6 +44,7 @@ public class HelloController {
             txtArea.setText("Error cero no es aceptado");
             return;
         }
+        double resultado;
         txtArea.setText("Welcome to JavaFX Application!");
     }
     @FXML
@@ -51,6 +53,7 @@ public class HelloController {
             txtArea.setText("Error cero no es aceptado");
             return;
         }
+        double resultado;
         txtArea.setText("Welcome to JavaFX Application!");
     }
 
