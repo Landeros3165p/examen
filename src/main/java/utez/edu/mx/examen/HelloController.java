@@ -6,55 +6,68 @@ import javafx.scene.control.TextField;
 import javafx.scene.Scene;
 
 public class HelloController {
-    @FXML
-    private Label lblNumero1;
-    @FXML
-    private  Label lblNumero2;
-    @FXML
-    private TextField txtNumero1;
-    @FXML
-    private TextField txtNumero2;
-    @FXML
-    private TextField txtArea;
-    @FXML
-    private  Object Circulo;
-    @FXML
-    private  Object Rectangulo;
-    @FXML
-    private Object Cuadrado;
 
-
-
+    @FXML
+    public Label lblNumero1;
+    @FXML
+    public Label lblNumero2;
+    @FXML
+    public TextField txtNumero1;
+    @FXML
+    public TextField txtNumero2;
+    @FXML
+    public TextField txtArea;
 
     @FXML
     protected void onMCirculoClick() {
-       if (lblNumero1.equals("0")||lblNumero2.equals("0")){
-           txtArea.setText("Error cero no es aceptado");
-           return;
-       }
-        double resultado;
 
-       double pi= 3.1416;
+            double radio = Double.parseDouble(txtNumero1.getText());
+
+            if (radio == 0) {
+                txtArea.setText("Error: cero no es aceptado");
+                return;
+            }
+
+            double resultado = 3.1416 * radio * radio;
+
+            txtArea.setText("Área del círculo: " + resultado);
 
 
     }
+
     @FXML
     protected void onMRectanguloClick() {
-        if (lblNumero1.equals("0")||lblNumero2.equals("0")){
-            txtArea.setText("Error cero no es aceptado");
-            return;
-        }
-        double resultado;
-        txtArea.setText("Welcome to JavaFX Application!");
-    }
-    @FXML
-    protected void onMCuadradoClick() {
-        if (lblNumero1.equals("0")||lblNumero2.equals("0")){
-            txtArea.setText("Error cero no es aceptado");
-            return;
-        }
-        double resultado;
-        txtArea.setText("Welcome to JavaFX Application!");
+
+            double base = Double.parseDouble(txtNumero1.getText());
+            double altura = Double.parseDouble(txtNumero2.getText());
+
+            if (base == 0 || altura == 0) {
+                txtArea.setText("Error: cero no es aceptado");
+                return;
+            }
+
+            double resultado = base * altura;
+
+            txtArea.setText("Área del rectángulo: " + resultado);
+
+
     }
 
+    @FXML
+    protected void onMCuadradoClick() {
+
+            double lado = Double.parseDouble(txtNumero1.getText());
+
+            if (lado == 0) {
+                txtArea.setText("Error: cero no es aceptado");
+                return;
+            }
+
+            double resultado = lado * lado;
+
+            txtArea.setText("Área del cuadrado: " + resultado);
+
+
+
+    }
 }
